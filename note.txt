@@ -1,0 +1,16 @@
+<form>
+<fieldset>
+                    <legend for="">Missions You joined</legend>
+                    
+                    <input type="checkbox" name="" id="place">
+                    <label for="place">Vieatnam</label>
+
+                    <input type="checkbox" name="" id="place">
+                    <label for="place">Mienmanr</label>
+
+</fieldset>
+</form?
+
+***Margin: margin: 0 auto: (when we do not use flex)
+***horizontally center korar common way: margin: 0 auto:
+that means top-bottm margin 0, left-right auto adjust.
